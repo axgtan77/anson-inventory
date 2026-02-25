@@ -1,0 +1,14 @@
+# Data files (large / proprietary)
+data/
+logs/
+
+# FoxPro / DBF files
+*.FPB
+*.fpb
+*.dbf
+*.DBF
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
